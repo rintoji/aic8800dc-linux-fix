@@ -1,6 +1,9 @@
 # AIC8800DC Wi-Fi stick — legacy MCU1 driver (Tenda AX300 / U2)
 
 
+
+
+
 <div align="center">
 
 <img src="AX300.png" alt="Tenda" width="200">
@@ -12,6 +15,11 @@
 
 
 ---
+
+
+
+
+
 
 One-script installer for USB Wi-Fi adapters based on the **AIC8800DC** chip
 with **MCU revision 1** 
