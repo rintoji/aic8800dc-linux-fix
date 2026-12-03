@@ -1,6 +1,6 @@
 <div align="right">
   <a href="https://github.com/rintoji" aria-label="View source on GitHub">
-    <img src="docs/github-corner-cutout.svg" width="80" alt="View source on GitHub">
+    <img src="github-corner-cutout.svg" width="80" alt="View source on GitHub">
   </a>
 </div>
 # AIC8800DC Wi-Fi stick — legacy MCU1 driver (Tenda AX300 / U2)
