@@ -1,58 +1,62 @@
-<div align="right">
-  <a href="https://github.com/rintoji/aic8800dc-linux-fix" aria-label="View source on GitHub">
+ <div align="right">
+  <a href="https://github.com/rintoji/aic8800dc-linux-fix">
     <img src="github-corner-cutout.svg" width="80" alt="View source on GitHub">
   </a>
 </div>
 
-
-
 <div align="center">
 
-<img src="AX300.png" alt="Tenda" width="200">
+<img src="AX300.png" alt="Tenda AX300" width="190">
 
+# AIC8800DC Wi-Fi Driver
 
+### Legacy MCU1 Driver · Tenda AX300 / U2
+
+<p>
+  <img src="https://img.shields.io/badge/SHELL-100%25-89e051?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/MCU-MCU1-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PLATFORM-ARCH%20LINUX-1793d1?style=for-the-badge&logo=archlinux&logoColor=white">
+  <img src="https://img.shields.io/badge/STATUS-TESTED-brightgreen?style=for-the-badge">
+</p>
+
+<p>
+  <b>One script. One driver. Your Wi-Fi back.</b>
+</p>
 
 </div>
-<br>
-
 
 ---
 
+One-script installer for USB Wi-Fi adapters based on the **AIC8800DC** chip with **MCU revision 1**
 
-<br>
+(USB ID `2604:0014` on the Tenda AX300, also `a69c:88dc`, `a69c:8800`, …).
 
-# AIC8800DC Wi-Fi stick — legacy MCU1 driver (Tenda AX300 / U2)
+<sub>Tested on Arch / Omarchy Linux (kernel 7.2.x), 2026-10-29.</sub>
 
+---
 
+## ⚡ TL;DR
 
-
-
-
-One-script installer for USB Wi-Fi adapters based on the **AIC8800DC** chip
-with **MCU revision 1** 
-(USB ID `2604:0014` on the Tenda AX300, also
-`a69c:88dc`, `a69c:8800`, …).
-
-Tested on Arch / Omarchy Linux (kernel 7.2.x), 2026-10-29.
-
-
-## TL;DR
+Quick commands to get started:
 
 ```bash
-sudo ./aic8800-legacy-install.sh          # install or repair
-sudo ./aic8800-legacy-install.sh --status # health check
+# Install or repair
+sudo ./aic8800-legacy-install.sh
+
+# Health check
+sudo ./aic8800-legacy-install.sh --status
+
+# Uninstall
 sudo ./aic8800-legacy-install.sh --uninstall
 ```
 
-Needs internet only to download the driver source (4 MB). If you have no
-internet on that machine, use the offline kit (see below) or tether a phone.
+Needs internet only to download the driver source (4 MB). If you have no internet on that machine, use the offline kit (see below) or tether a phone.
 
 ---
 
-## Why a special script?
+## 🔍 Why a special script?
 
-The upstream project's `main` branch only supports **MCU0** sticks. On an
-**MCU1** stick it dies during firmware upload:
+The upstream project's `main` branch only supports **MCU0** sticks. On an **MCU1** stick it dies during firmware upload:
 
 ```
 Start app: 00130009, 4
