@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="Tenda_ax300.png" alt="Tenda" width="200">
+<img src="Tenda_ax300_white.png" alt="Tenda" width="200">
 
 
 
