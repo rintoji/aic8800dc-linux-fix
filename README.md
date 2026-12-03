@@ -8,13 +8,15 @@
 
 </div>
 
+
+
+---
 One-script installer for USB Wi-Fi adapters based on the **AIC8800DC** chip
 with **MCU revision 1** (USB ID `2604:0014` on the Tenda AX300, also
 `a69c:88dc`, `a69c:8800`, …).
 
 Tested on Arch / Omarchy Linux (kernel 7.2.x), 2026-10-29.
 
----
 
 ## TL;DR
 
